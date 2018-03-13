@@ -1,0 +1,1 @@
+The aims of introducing an adapter 
