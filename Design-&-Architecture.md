@@ -1,1 +1,6 @@
-[blank page]
+The original version of CHAIn supported SPARQL queries for RDF data. A re-implementation of this version was carried out during the summer of 2017, and is detailed in the section entitled “CHAIn Re-Implementation Specification”.
+In 2018, CHAIn was expanded by a group of MEng Software Engineering students to work with simple SQL queries as well as SPARQL. Despite the re-implementation of the SPARQL version, there were still issues with CHAIn which made it tricky to expand. The SPARQL impementation was tightly coupled with the data source and so expanding the code to also work with SQL would have further increased the coupling and would have made the code very messy and even more difficult to expand in the future.
+
+A decision therefore needed to be made as to the immediate focus of the project: whether it was more useful to refactor the current code to reduce coupling and make CHAIn more expandable for any future data-sources; or whether to create a new implementation for SQL data which was separate from the original implementation.
+
+It was decided that the SQL expansion would be most useful at this stage. This would allow a new interface to be created which would layout the structure to be used for any future data formats which would be added, while also providing an uncoupled implementation which would work for very simple SQL queries. The SPARQL code could then be refactored to use this new interface at a later date.
