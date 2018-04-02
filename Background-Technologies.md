@@ -6,6 +6,14 @@ semantic heterogeneity.
 Given two graph-like structures e.g. relational database schemas and lightweight ontologies, semantic matching
 is an operator that produces matched pairs of nodes from each related by semantic content.
 
+* Resource discovery
+* Data integration
+* Query translation 
+* Data migration
+* Peer to peer networks 
+* Agent communication
+*Merging schema and ontology
+
 In a filesystem, semantic matching could be used to pair two folders named ‘car’ and ‘vehicle’. WordNet 4 , a
 lexical database for the English language could be used to relate these nodes by the fact they are synonyms.
 
