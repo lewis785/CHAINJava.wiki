@@ -1,3 +1,3 @@
-![Graphic masterpiece](https://scontent-lhr3-1.xx.fbcdn.net/v/t31.0-8/27628657_10210039807304872_3690548500055844418_o.jpg?oh=16208c415f5d211e720193c86a40cb2c&oe=5B4AAFF7)
+![CHAIn: Combining Heterogeneous Agencies' Information](https://user-images.githubusercontent.com/6493590/38195471-7ff6083c-3675-11e8-9c05-c07d5bc094fb.png)
 
 Welcome to the CHAINJava wiki!
