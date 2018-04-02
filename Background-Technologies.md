@@ -60,4 +60,10 @@ In terms of the CHAIn project, WordNet is used to find a list of related terms i
 match is not found in the target database. Using the synsets of WordNet this can be an extremely powerful and
 useful tool in this situation. It can provide a wide range of possible words which can be searched for in the target
 database, giving a much higher chance of producing a matching schema which is needed to successfully run a query.
-In our implementation of the SQL part of CHAIn, we can definitely make a similar use of the WordNet t
+
+## MySQL Connector & JDBC
+MySQL provides connectivity for client applications developed in the Java programming language with MySQL Connector/J, a driver that implements the Java Database Connectivity (JDBC) API.
+
+MySQL Connector/J is a JDBC Type 4 driver. The Type 4 designation means that the driver is a pure Java implementation of the MySQL protocol and does not rely on the MySQL client libraries.
+
+For more information, see [here](https://dev.mysql.com/doc/connector-j/5.1/en/connector-j-overview.html).
